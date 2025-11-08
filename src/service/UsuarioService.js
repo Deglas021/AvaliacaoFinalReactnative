@@ -13,7 +13,7 @@ import {
 } from "firebase/firestore";
 
 import { db } from "./firebaseConnections";
-const usuarioCollection = collection(db, "usuario");
+const usuarioCollection = collection(db, "usuarios");
 
 
 //Criar produto
@@ -50,21 +50,21 @@ export const obterUsuarios = async () => {
 
 //ler um por id
 export const obterUsuariosPorId = async (id) =>{
-    const docRef = doc(db, "usuario", id);
+    const docRef = doc(db, "usuarios", id);
     const d = await getDoc(docRef);
     if (!d.exists()) return null;
     return {id: d.id, ...d.data()};
 };
 
 //Atualizar
-export const atualizarpUsuario = async (id, dados) =>{
-    const docRef = doc(db, "usuario", id);
+export const atualizarUsuario = async (id, dados) =>{
+    const docRef = doc(db, "usuarios", id);
     await updateDoc(docRef, { ...dados, updatedAt: serverTimestamp()});
 };
 
 //deletar
 export const deletarUsuario = async (id) => {
-    const docRef = doc(db, "usuario", id);
+    const docRef = doc(db, "usuarios", id);
     await deleteDoc(docRef);
 };
 
