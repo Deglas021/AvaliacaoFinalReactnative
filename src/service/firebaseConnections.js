@@ -20,13 +20,15 @@ import { getAuth, signInAnonymously } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyDRWyMaFowzUdoYGeWPGCP_tkS3YcxReUc",
-  authDomain: "crudapp-df7d8.firebaseapp.com",
-  projectId: "crudapp-df7d8",
-  storageBucket: "crudapp-df7d8.firebasestorage.app",
-  messagingSenderId: "1014605696448",
-  appId: "1:1014605696448:web:7fe7f014c8ce96e915cc25"
+  apiKey: "AIzaSyBmLwA456KPxVwtDSMVxodKrDvL-EE25_4",
+  authDomain: "projeto-crud-avaliacao-final.firebaseapp.com",
+  projectId: "projeto-crud-avaliacao-final",
+  storageBucket: "projeto-crud-avaliacao-final.firebasestorage.app",
+  messagingSenderId: "487072646529",
+  appId: "1:487072646529:web:4d85234dcf0485dfb95480",
+  measurementId: "G-B6QC06C5ZG"
 };
+
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);

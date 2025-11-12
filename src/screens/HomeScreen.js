@@ -9,14 +9,14 @@ export default function HomeScreen({navigation}) {
           style={styles.styleButtom}
           onPress={()=> navigation.navigate("Cadastro")}  
         >
-        <Text  style={styles.buttomText}>Cadastrar Produtos</Text>
+        <Text  style={styles.buttomText}>Cadastrar usuário</Text>
         </TouchableOpacity>
 
         <TouchableOpacity
           style={styles.styleButtom}
           onPress={()=> navigation.navigate("Lista")}  
         >
-        <Text style={styles.buttomText}>Listar Produtos</Text>
+        <Text style={styles.buttomText}>Listar usuário</Text>
         </TouchableOpacity>
     
       </View>
